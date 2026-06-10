@@ -1,0 +1,15 @@
+{
+  "name": "activity-01-intro-to-javascript",
+  "version": "1.0.0",
+  "description": "W2 Activity 01: Introduction to JavaScript - Learn to link external JS files and write inline JavaScript",
+  "main": "index.html",
+  "scripts": {
+    "start": "servor --reload"
+  },
+  "keywords": ["javascript", "beginner", "external-js", "inline-js", "web-development"],
+  "author": "Telebort Engineering",
+  "license": "MIT",
+  "dependencies": {
+    "servor": "^4.0.2"
+  }
+}
